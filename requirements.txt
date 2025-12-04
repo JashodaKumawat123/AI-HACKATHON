@@ -1,0 +1,17 @@
+fastapi>=0.95.0
+uvicorn[standard]>=0.22.0
+sqlalchemy>=1.4
+alembic
+pydantic>=1.10
+feedparser
+beautifulsoup4
+readability-lxml
+sentence-transformers
+faiss-cpu
+spacy
+python-dotenv
+requests
+scikit-learn
+gunicorn
+
+

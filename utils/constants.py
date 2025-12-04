@@ -1,0 +1,3 @@
+DEFAULTS = {
+    "DEDUPE_THRESHOLD": 0.92,
+}

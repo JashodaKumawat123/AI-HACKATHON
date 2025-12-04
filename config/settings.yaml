@@ -1,0 +1,13 @@
+logging:
+  level: INFO
+
+ingestion:
+  feeds: []
+  user_agent: "financial-news-intel/1.0"
+
+dedupe:
+  embedding_model: "all-mpnet-base-v2"
+  similarity_threshold: 0.92
+
+ner:
+  model: "en_core_web_trf"
